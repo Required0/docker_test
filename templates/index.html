@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>DevOps Practice App</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Привет! Это моё приложение 🚀</h1>
+    <p>Я запущено на сервере: <strong>{{ hostname }}</strong></p>
+    <p>Версия приложения: <span class="badge">{{ version }}</span></p>
+    <hr>
+    <p>Сейчас мы учимся деплоить этот код!</p>
+  </div>
+</body>
+</html>
